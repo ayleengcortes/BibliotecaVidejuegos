@@ -1,0 +1,75 @@
+:root {
+  --primary-orange: #FF6B35;
+  --primary-yellow: #FFD11A;
+  --dark-bg: #1a1a1a;
+  --text-light: #f8f9fa;
+}
+
+body {
+  background-color: var(--dark-bg);
+  color: var(--text-light);
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+.navbar {
+  background-color: var(--primary-orange) !important;
+}
+
+.navbar-brand, .nav-link {
+  color: white !important;
+  font-weight: bold;
+}
+
+.nav-link:hover {
+  color: var(--primary-yellow) !important;
+}
+
+.btn-primary {
+  background-color: var(--primary-orange);
+  border-color: var(--primary-orange);
+  color: white;
+}
+
+.btn-primary:hover {
+  background-color: #e55a2b;
+  border-color: #e55a2b;
+  color: white;
+}
+
+.btn-warning {
+  background-color: var(--primary-yellow);
+  border-color: var(--primary-yellow);
+  color: #000;
+}
+
+.btn-warning:hover {
+  background-color: #e6bc17;
+  border-color: #e6bc17;
+}
+
+.card {
+  background-color: #2a2a2a;
+  border: 1px solid #444;
+  color: var(--text-light);
+  transition: transform 0.2s ease-in-out;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  border-color: var(--primary-yellow);
+}
+
+.card-title {
+  color: var(--primary-yellow);
+}
+
+.spinner-border {
+  color: var(--primary-orange);
+}
+
+.form-control:focus, .form-select:focus {
+  background-color: #333 !important;
+  color: var(--text-light) !important;
+  border-color: var(--primary-orange);
+  box-shadow: 0 0 0 0.25rem rgba(255, 107, 53, 0.25);
+}
